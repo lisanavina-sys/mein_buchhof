@@ -1,0 +1,123 @@
+ BODY { background-color: #8c4747;
+  color: white;
+}
+
+
+
+ .hero{
+  background-image:  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url("Antiquariat-von-innen.jpg");
+  background-size: cover;    
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  height: 100vh;
+
+
+}
+
+
+.Öffnungszeiten {
+  color: rgb(241, 241, 243);
+  text-align: center;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.Link {
+  color: rgb(241, 241, 243);
+}
+
+
+.dritte-box {
+    border: 2px solid #333;   
+    padding: 16px;           
+    width: fit-content;      
+    background-color: #a85656;
+    border-radius: 8px;  
+    color: rgb(255, 255, 255);
+  
+   }
+
+   .zweite-tabelle {
+  background-color:rgb(78, 6, 6);
+  border-bottom: black;
+  width: 80%
+  }
+
+.dritte-tabelle {  width: 100%;
+}
+
+
+
+h1 {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-family:cursive;
+}
+
+h2 {
+  color: rgb(255, 255, 255);
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  }
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+
+}
+ 
+
+.erste-tabelle{
+  background-color:lightpink;
+   width: 100%;
+}
+
+
+.Startseite-box{
+  border: 2px solid #fffcfc;   
+    padding: 16px;           
+    width: fit-content;      
+    background-color: lightpink;
+    border-radius: 8px;  
+    color: rgb(255, 255, 255);
+    }
+
+
+
+
+
+
+.contaner{
+   width: 100%;
+  
+   }
+
+.article {
+  text-align: justify;
+max-width: 600px;
+}
+
+.box {
+    border: 2px solid #333;   
+    padding: 16px;           
+    width: fit-content;      
+    background-color: #7e3a3a;
+    border-radius: 8px;  
+   }
+
+   .zweite-box {
+    border: 2px solid #333;   
+    padding: 16px;           
+    width: fit-content;      
+    background-color: #62292c;
+    border-radius: 8px; 
+     width: 100%; 
+   }
+.artikel-blocksatz p {
+  text-align: justify;
+}
+
+
+   
+
+
